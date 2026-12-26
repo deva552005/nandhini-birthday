@@ -25,7 +25,7 @@ header.hero#home {
             rgba(0, 0, 0, 0.60),
             rgba(0, 0, 0, 0.70)
         ),
-        url("images/nandhu.jpg");
+        url("./nandhu.jpg");
 
     background-size: cover;
     background-position: center;
