@@ -19,16 +19,19 @@ section{max-width:1120px;margin:auto;padding:90px 24px;text-align:center}.intro 
 @media(max-width:440px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:250px}}
 
 
+
 header.hero#home {
-    background:
+    background-image:
         linear-gradient(
-            rgba(0, 0, 0, 0.60),
-            rgba(0, 0, 0, 0.70)
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.40)
         ),
         url("./nandhu.jpg");
 
-    background-size: cover;
-    background-position: center;
+    background-position: center center;
     background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
 }
+
 
