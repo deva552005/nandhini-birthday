@@ -20,18 +20,20 @@ section{max-width:1120px;margin:auto;padding:90px 24px;text-align:center}.intro 
 
 
 
-header.hero#home {
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.25),
-            rgba(0, 0, 0, 0.40)
-        ),
-        url("./nandhu.jpg");
 
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-size: cover;
+header.hero#home {
+    background: url("./nandhu.jpg") center center / cover no-repeat !important;
     min-height: 100vh;
+    position: relative;
+    isolation: isolate;
+}
+
+header.hero#home::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.30);
+    z-index: -1;
 }
 
 
